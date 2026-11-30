@@ -1,0 +1,1171 @@
+********************************************************************************
+Obsolete PIO Core v6.1.19 is used (previous was 6.2.0)
+Please remove multiple PIO Cores from a system:
+https://docs.platformio.org/en/latest/core/installation/troubleshooting.html
+********************************************************************************
+--- Terminal on /dev/ttyACM0 | 115200 8-N-1
+--- Available filters and text transformations: debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+ESS
+Telemetry #619 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #620 confirmed by TFT ACK
+Telemetry #621 queued: by TFT ACK
+Telemetry #739 queued: time=1792871948 T=25.64 H=60.41 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #739 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #740 confirmed by TFT ACK
+Telemetry #741 queued: time=1792871950 T=25.65 H=60.44 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #741 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #742 confirmed by TFT ACK
+Telemetry #743 queued: time=1792871952 T=25.68 H=60.43 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #743 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #744 confirmed by TFT ACK
+Telemetry #745 queued: time=1792871954 T=25.67 H=60.40 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #745 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #746 confirmed by TFT ACK
+Telemetry #747 queued: time=1792871956 T=25.67 H=60.38 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #747 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #748 confirmed by TFT ACK
+Telemetry #749 queued: time=1792871958 T=25.70 H=60.35 light=3645
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #749 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #750 confirmed by TFT ACK
+Telemetry #751 queued: time=1792871960 T=25.67 H=60.38 light=3640
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #751 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #752 confirmed by TFT ACK
+Telemetry #753 queued: time=1792871962 T=25.67 H=60.49 light=3639
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #753 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #754 confirmed by TFT ACK
+Telemetry #755 queued: time=1792871964 T=25.67 H=60.46 light=3643
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #755 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #756 confirmed by TFT ACK
+Telemetry #757 queued: time=1792871966 T=25.70 H=60.42 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #757 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #758 confirmed by TFT ACK
+Telemetry #759 queued: time=1792871968 T=25.68 H=60.42 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #759 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #760 confirmed by TFT ACK
+Telemetry #761 queued: time=1792871970 T=25.67 H=60.50 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #761 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #762 confirmed by TFT ACK
+Telemetry #763 queued: time=1792871972 T=25.68 H=60.44 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #763 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #764 confirmed by TFT ACK
+Telemetry #765 queued: time=1792871974 T=25.67 H=60.42 light=3692
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #765 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #766 confirmed by TFT ACK
+Telemetry #767 queued: time=1792871976 T=25.70 H=60.56 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #767 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #768 confirmed by TFT ACK
+Telemetry #769 queued: time=1792871978 T=25.70 H=60.69 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #769 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #770 confirmed by TFT ACK
+Telemetry #771 queued: time=1792871980 T=25.71 H=60.84 light=3688
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #771 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #772 confirmed by TFT ACK
+Telemetry #773 queued: time=1792871982 T=25.71 H=60.97 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #773 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #774 confirmed by TFT ACK
+Telemetry #775 queued: time=1792871984 T=25.68 H=60.88 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #775 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #776 confirmed by TFT ACK
+Telemetry #777 queued: time=1792871986 T=25.70 H=60.92 light=3677
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #777 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #778 confirmed by TFT ACK
+Telemetry #779 queued: time=1792871988 T=25.68 H=60.86 light=3684
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #779 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #780 confirmed by TFT ACK
+Telemetry #781 queued: time=1792871990 T=25.71 H=60.80 light=3693
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #781 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #782 confirmed by TFT ACK
+Telemetry #783 queued: time=1792871992 T=25.70 H=60.74 light=3692
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #783 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #784 confirmed by TFT ACK
+Telemetry #785 queued: time=1792871994 T=25.71 H=60.74 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #785 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #786 confirmed by TFT ACK
+Telemetry #787 queued: time=1792871996 T=25.72 H=60.72 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #787 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #788 confirmed by TFT ACK
+Telemetry #789 queued: time=1792871998 T=25.71 H=60.63 light=3702
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #789 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #790 confirmed by TFT ACK
+Telemetry #791 queued: time=1792872000 T=25.71 H=60.58 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #791 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #792 confirmed by TFT ACK
+Telemetry #793 queued: time=1792872002 T=25.72 H=60.55 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #793 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #794 confirmed by TFT ACK
+Telemetry #795 queued: time=1792872004 T=25.74 H=60.51 light=3703
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #795 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #796 confirmed by TFT ACK
+Telemetry #797 queued: time=1792872006 T=25.74 H=60.45 light=3694
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #797 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #798 confirmed by TFT ACK
+Telemetry #799 queued: time=1792872008 T=25.74 H=60.38 light=3683
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #799 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #800 confirmed by TFT ACK
+Telemetry #801 queued: time=1792872010 T=25.74 H=60.38 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #801 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #802 confirmed by TFT ACK
+Telemetry #803 queued: time=1792872012 T=25.74 H=60.49 light=3703
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #803 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #804 confirmed by TFT ACK
+Telemetry #805 queued: time=1792872014 T=25.74 H=60.55 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #805 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #806 confirmed by TFT ACK
+Telemetry #807 queued: time=1792872016 T=25.75 H=60.50 light=3703
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #807 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #808 confirmed by TFT ACK
+Telemetry #809 queued: time=1792872018 T=25.72 H=60.50 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #809 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #810 confirmed by TFT ACK
+Telemetry #811 queued: time=1792872020 T=25.72 H=60.48 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #811 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #812 confirmed by TFT ACK
+Telemetry #813 queued: time=1792872022 T=25.78 H=60.46 light=3702
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #813 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #814 confirmed by TFT ACK
+Telemetry #815 queued: time=1792872024 T=25.74 H=60.41 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #815 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #816 confirmed by TFT ACK
+Telemetry #817 queued: time=1792872026 T=25.74 H=60.30 light=3661
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #817 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #818 confirmed by TFT ACK
+Telemetry #819 queued: time=1792872028 T=25.75 H=60.30 light=3700
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #819 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #820 confirmed by TFT ACK
+Telemetry #821 queued: time=1792872030 T=25.75 H=60.34 light=3706
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #821 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #822 confirmed by TFT ACK
+Telemetry #823 queued: time=1792872032 T=25.77 H=60.35 light=3705
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #823 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #824 confirmed by TFT ACK
+Telemetry #825 queued: time=1792872034 T=25.77 H=60.38 light=3706
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #825 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #826 confirmed by TFT ACK
+Telemetry #827 queued: time=1792872036 T=25.77 H=60.45 light=3709
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #827 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #828 confirmed by TFT ACK
+Telemetry #829 queued: time=1792872038 T=25.78 H=60.46 light=3705
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #829 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #830 confirmed by TFT ACK
+Telemetry #831 queued: time=1792872040 T=25.77 H=60.51 light=3703
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #831 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #832 confirmed by TFT ACK
+Telemetry #833 queued: time=1792872042 T=25.77 H=60.60 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #833 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #834 confirmed by TFT ACK
+Telemetry #835 queued: time=1792872044 T=25.78 H=60.74 light=3696
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #835 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #836 confirmed by TFT ACK
+Telemetry #837 queued: time=1792872046 T=25.78 H=60.81 light=3707
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #837 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #838 confirmed by TFT ACK
+Telemetry #839 queued: time=1792872048 T=25.78 H=60.90 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #839 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #840 confirmed by TFT ACK
+Telemetry #841 queued: time=1792872050 T=25.80 H=60.97 light=3693
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #841 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #842 confirmed by TFT ACK
+Telemetry #843 queued: time=1792872052 T=25.77 H=60.91 light=3707
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #843 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #844 confirmed by TFT ACK
+Telemetry #845 queued: time=1792872054 T=25.78 H=60.88 light=3700
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #845 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #846 confirmed by TFT ACK
+Telemetry #847 queued: time=1792872056 T=25.78 H=60.83 light=3692
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #847 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #848 confirmed by TFT ACK
+Telemetry #849 queued: time=1792872058 T=25.78 H=60.80 light=3692
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #849 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #850 confirmed by TFT ACK
+Telemetry #851 queued: time=1792872060 T=25.77 H=60.74 light=3695
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #851 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #852 confirmed by TFT ACK
+Telemetry #853 queued: time=1792872062 T=25.77 H=60.70 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #853 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #854 confirmed by TFT ACK
+Telemetry #855 queued: time=1792872064 T=25.77 H=60.65 light=3693
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #855 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #856 confirmed by TFT ACK
+Telemetry #857 queued: time=1792872066 T=25.78 H=60.59 light=3693
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #857 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #858 confirmed by TFT ACK
+Telemetry #859 queued: time=1792872068 T=25.80 H=60.55 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #859 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #860 confirmed by TFT ACK
+Telemetry #861 queued: time=1792872070 T=25.78 H=60.54 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #861 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #862 confirmed by TFT ACK
+Telemetry #863 queued: time=1792872072 T=25.80 H=60.52 light=3693
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #863 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #864 confirmed by TFT ACK
+Telemetry #865 queued: time=1792872074 T=25.80 H=60.46 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #865 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #866 confirmed by TFT ACK
+Telemetry #867 queued: time=1792872076 T=25.78 H=60.58 light=3700
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #867 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #868 confirmed by TFT ACK
+Telemetry #869 queued: time=1792872078 T=25.80 H=60.56 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #869 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #870 confirmed by TFT ACK
+LoRa RX: 88 bytes, RSSI=-44 SNR=8.75
+LoRa NODE=1 CNT=2 accepted SOIL=4% raw=2942 BAT=4026mV/80%
+Node TEMP=25.1 C
+Node HUM=58.6%
+LoRa ACK NODE=1 CNT=2: TX started
+LoRa ACK TX complete; RX restored
+Telemetry #871 queued: time=1792872080 T=25.82 H=60.65 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #871 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #872 confirmed by TFT ACK
+Telemetry #873 queued: time=1792872082 T=25.84 H=60.71 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #873 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #874 confirmed by TFT ACK
+Telemetry #875 queued: time=1792872084 T=25.85 H=60.64 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #875 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #876 confirmed by TFT ACK
+Telemetry #877 queued: time=1792872086 T=25.88 H=60.57 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #877 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #878 confirmed by TFT ACK
+Telemetry #879 queued: time=1792872088 T=25.84 H=60.55 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #879 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #880 confirmed by TFT ACK
+Telemetry #881 queued: time=1792872090 T=25.85 H=60.54 light=3688
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #881 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #882 confirmed by TFT ACK
+Telemetry #883 queued: time=1792872092 T=25.84 H=60.48 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #883 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #884 confirmed by TFT ACK
+Telemetry #885 queued: time=1792872094 T=25.85 H=60.50 light=3709
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #885 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #886 confirmed by TFT ACK
+Telemetry #887 queued: time=1792872096 T=25.85 H=60.53 light=3708
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #887 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #888 confirmed by TFT ACK
+Telemetry #889 queued: time=1792872098 T=25.84 H=60.47 light=3701
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #889 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #890 confirmed by TFT ACK
+Telemetry #891 queued: time=1792872100 T=25.88 H=60.46 light=3709
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #891 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #892 confirmed by TFT ACK
+Telemetry #893 queued: time=1792872102 T=25.85 H=60.57 light=3705
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #893 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #894 confirmed by TFT ACK
+Telemetry #895 queued: time=1792872104 T=25.86 H=60.54 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #895 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #896 confirmed by TFT ACK
+Telemetry #897 queued: time=1792872106 T=25.84 H=60.50 light=3724
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #897 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #898 confirmed by TFT ACK
+Telemetry #899 queued: time=1792872108 T=25.85 H=60.41 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #899 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #900 confirmed by TFT ACK
+Telemetry #901 queued: time=1792872110 T=25.88 H=60.35 light=3666
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #901 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #902 confirmed by TFT ACK
+Telemetry #903 queued: time=1792872112 T=25.88 H=60.30 light=3717
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #903 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #904 confirmed by TFT ACK
+Telemetry #905 queued: time=1792872114 T=25.91 H=60.23 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #905 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #906 confirmed by TFT ACK
+Telemetry #907 queued: time=1792872116 T=25.89 H=60.14 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #907 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #908 confirmed by TFT ACK
+Telemetry #909 queued: time=1792872118 T=25.92 H=60.16 light=3708
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #909 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #910 confirmed by TFT ACK
+Telemetry #911 queued: time=1792872120 T=25.89 H=60.36 light=3699
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #911 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #912 confirmed by TFT ACK
+Telemetry #913 queued: time=1792872122 T=25.89 H=60.24 light=3711
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #913 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #914 confirmed by TFT ACK
+Telemetry #915 queued: time=1792872124 T=25.92 H=60.24 light=3705
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #915 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #916 confirmed by TFT ACK
+Telemetry #917 queued: time=1792872126 T=25.91 H=60.31 light=3733
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #917 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #918 confirmed by TFT ACK
+Telemetry #919 queued: time=1792872128 T=25.92 H=60.44 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #919 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #920 confirmed by TFT ACK
+Telemetry #921 queued: time=1792872130 T=25.93 H=60.32 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #921 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #922 confirmed by TFT ACK
+Telemetry #923 queued: time=1792872132 T=25.92 H=60.19 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #923 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #924 confirmed by TFT ACK
+Telemetry #925 queued: time=1792872134 T=25.95 H=60.12 light=3709
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #925 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #926 confirmed by TFT ACK
+Telemetry #927 queued: time=1792872136 T=25.95 H=60.04 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #927 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #928 confirmed by TFT ACK
+Telemetry #929 queued: time=1792872138 T=25.96 H=60.01 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #929 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #930 confirmed by TFT ACK
+Telemetry #931 queued: time=1792872140 T=25.96 H=60.04 light=3707
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #931 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #932 confirmed by TFT ACK
+Telemetry #933 queued: time=1792872142 T=25.98 H=59.98 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #933 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #934 confirmed by TFT ACK
+Telemetry #935 queued: time=1792872144 T=25.96 H=60.00 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #935 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #936 confirmed by TFT ACK
+Telemetry #937 queued: time=1792872146 T=25.96 H=59.98 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #937 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #938 confirmed by TFT ACK
+Telemetry #939 queued: time=1792872148 T=25.96 H=60.02 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #939 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #940 confirmed by TFT ACK
+Telemetry #941 queued: time=1792872150 T=25.96 H=59.99 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #941 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #942 confirmed by TFT ACK
+Telemetry #943 queued: time=1792872152 T=25.99 H=60.04 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #943 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #944 confirmed by TFT ACK
+Telemetry #945 queued: time=1792872154 T=25.96 H=60.02 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #945 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #946 confirmed by TFT ACK
+Telemetry #947 queued: time=1792872156 T=25.99 H=60.10 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #947 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #948 confirmed by TFT ACK
+Telemetry #949 queued: time=1792872158 T=25.98 H=60.22 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #949 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #950 confirmed by TFT ACK
+Telemetry #951 queued: time=1792872160 T=25.96 H=60.26 light=3709
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #951 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #952 confirmed by TFT ACK
+Telemetry #953 queued: time=1792872162 T=25.95 H=60.20 light=3661
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #953 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #954 confirmed by TFT ACK
+Telemetry #955 queued: time=1792872164 T=25.98 H=60.10 light=3663
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #955 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #956 confirmed by TFT ACK
+Telemetry #957 queued: time=1792872166 T=25.96 H=60.10 light=3660
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #957 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #958 confirmed by TFT ACK
+Telemetry #959 queued: time=1792872168 T=25.96 H=60.05 light=3663
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #959 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #960 confirmed by TFT ACK
+Telemetry #961 queued: time=1792872170 T=25.96 H=60.06 light=3709
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #961 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #962 confirmed by TFT ACK
+Telemetry #963 queued: time=1792872172 T=25.98 H=60.10 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #963 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #964 confirmed by TFT ACK
+Telemetry #965 queued: time=1792872174 T=25.98 H=60.09 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #965 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #966 confirmed by TFT ACK
+Telemetry #967 queued: time=1792872176 T=25.99 H=60.11 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #967 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #968 confirmed by TFT ACK
+Telemetry #969 queued: time=1792872178 T=25.98 H=60.07 light=3730
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #969 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #970 confirmed by TFT ACK
+Telemetry #971 queued: time=1792872180 T=25.95 H=60.03 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #971 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #972 confirmed by TFT ACK
+Telemetry #973 queued: time=1792872182 T=25.99 H=60.00 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #973 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #974 confirmed by TFT ACK
+Telemetry #975 queued: time=1792872184 T=25.98 H=60.00 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #975 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #976 confirmed by TFT ACK
+Telemetry #977 queued: time=1792872186 T=25.99 H=60.00 light=3724
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #977 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #978 confirmed by TFT ACK
+Telemetry #979 queued: time=1792872188 T=25.96 H=60.03 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #979 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #980 confirmed by TFT ACK
+Telemetry #981 queued: time=1792872190 T=25.99 H=60.10 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #981 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #982 confirmed by TFT ACK
+Telemetry #983 queued: time=1792872192 T=25.98 H=60.19 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #983 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #984 confirmed by TFT ACK
+Telemetry #985 queued: time=1792872194 T=25.98 H=60.18 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #985 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #986 confirmed by TFT ACK
+Telemetry #987 queued: time=1792872196 T=25.98 H=60.27 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #987 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #988 confirmed by TFT ACK
+Telemetry #989 queued: time=1792872198 T=25.98 H=60.33 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #989 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #990 confirmed by TFT ACK
+Telemetry #991 queued: time=1792872200 T=25.96 H=60.28 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #991 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #992 confirmed by TFT ACK
+Telemetry #993 queued: time=1792872202 T=25.95 H=60.26 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #993 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #994 confirmed by TFT ACK
+Telemetry #995 queued: time=1792872204 T=25.98 H=60.31 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #995 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #996 confirmed by TFT ACK
+Telemetry #997 queued: time=1792872206 T=25.98 H=60.68 light=3717
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #997 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #998 confirmed by TFT ACK
+Telemetry #999 queued: time=1792872208 T=25.96 H=60.74 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #999 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1000 confirmed by TFT ACK
+Telemetry #1001 queued: time=1792872210 T=25.98 H=60.57 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1001 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1002 confirmed by TFT ACK
+Telemetry #1003 queued: time=1792872212 T=25.98 H=60.45 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1003 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1004 confirmed by TFT ACK
+Telemetry #1005 queued: time=1792872214 T=25.96 H=60.36 light=3711
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1005 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1006 confirmed by TFT ACK
+Telemetry #1007 queued: time=1792872216 T=25.96 H=60.32 light=3711
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1007 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1008 confirmed by TFT ACK
+Telemetry #1009 queued: time=1792872218 T=25.96 H=60.21 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1009 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1010 confirmed by TFT ACK
+Telemetry #1011 queued: time=1792872220 T=25.95 H=60.18 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1011 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1012 confirmed by TFT ACK
+Telemetry #1013 queued: time=1792872222 T=25.96 H=60.15 light=3708
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1013 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1014 confirmed by TFT ACK
+Telemetry #1015 queued: time=1792872224 T=25.95 H=60.18 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1015 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1016 confirmed by TFT ACK
+Telemetry #1017 queued: time=1792872226 T=25.93 H=60.19 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1017 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1018 confirmed by TFT ACK
+Telemetry #1019 queued: time=1792872228 T=25.93 H=60.27 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1019 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1020 confirmed by TFT ACK
+Telemetry #1021 queued: time=1792872230 T=25.96 H=60.45 light=3724
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1021 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1022 confirmed by TFT ACK
+Telemetry #1023 queued: time=1792872232 T=25.93 H=60.42 light=3707
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1023 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1024 confirmed by TFT ACK
+Telemetry #1025 queued: time=1792872234 T=25.95 H=60.43 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1025 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1026 confirmed by TFT ACK
+Telemetry #1027 queued: time=1792872236 T=25.98 H=60.43 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1027 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1028 confirmed by TFT ACK
+Telemetry #1029 queued: time=1792872238 T=25.98 H=60.42 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1029 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1030 confirmed by TFT ACK
+Telemetry #1031 queued: time=1792872240 T=25.95 H=60.40 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1031 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1032 confirmed by TFT ACK
+Telemetry #1033 queued: time=1792872242 T=25.96 H=60.31 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1033 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1034 confirmed by TFT ACK
+Telemetry #1035 queued: time=1792872244 T=25.96 H=60.24 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1035 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1036 confirmed by TFT ACK
+Telemetry #1037 queued: time=1792872246 T=25.98 H=60.17 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1037 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1038 confirmed by TFT ACK
+Telemetry #1039 queued: time=1792872248 T=25.98 H=60.11 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1039 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1040 confirmed by TFT ACK
+Telemetry #1041 queued: time=1792872250 T=25.99 H=60.18 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1041 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1042 confirmed by TFT ACK
+Telemetry #1043 queued: time=1792872252 T=25.98 H=60.20 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1043 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1044 confirmed by TFT ACK
+Telemetry #1045 queued: time=1792872254 T=25.96 H=60.16 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1045 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1046 confirmed by TFT ACK
+Telemetry #1047 queued: time=1792872256 T=25.99 H=60.13 light=3705
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1047 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1048 confirmed by TFT ACK
+Telemetry #1049 queued: time=1792872258 T=25.98 H=60.08 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1049 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1050 confirmed by TFT ACK
+Telemetry #1051 queued: time=1792872260 T=25.96 H=60.20 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1051 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1052 confirmed by TFT ACK
+Telemetry #1053 queued: time=1792872262 T=25.98 H=60.29 light=3732
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1053 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1054 confirmed by TFT ACK
+Telemetry #1055 queued: time=1792872264 T=25.98 H=60.25 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1055 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1056 confirmed by TFT ACK
+Telemetry #1057 queued: time=1792872266 T=25.96 H=60.21 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1057 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1058 confirmed by TFT ACK
+Telemetry #1059 queued: time=1792872268 T=25.96 H=60.24 light=3679
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1059 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1060 confirmed by TFT ACK
+Telemetry #1061 queued: time=1792872270 T=25.95 H=60.21 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1061 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1062 confirmed by TFT ACK
+Telemetry #1063 queued: time=1792872272 T=25.95 H=60.22 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1063 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1064 confirmed by TFT ACK
+Telemetry #1065 queued: time=1792872274 T=25.96 H=60.33 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1065 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1066 confirmed by TFT ACK
+Telemetry #1067 queued: time=1792872276 T=25.95 H=60.32 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1067 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1068 confirmed by TFT ACK
+Telemetry #1069 queued: time=1792872278 T=25.95 H=60.26 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1069 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1070 confirmed by TFT ACK
+Telemetry #1071 queued: time=1792872280 T=25.92 H=60.21 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1071 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1072 confirmed by TFT ACK
+Telemetry #1073 queued: time=1792872282 T=25.93 H=60.35 light=3724
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1073 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1074 confirmed by TFT ACK
+Telemetry #1075 queued: time=1792872284 T=25.93 H=60.30 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1075 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1076 confirmed by TFT ACK
+Telemetry #1077 queued: time=1792872286 T=25.95 H=60.28 light=3669
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1077 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1078 confirmed by TFT ACK
+Telemetry #1079 queued: time=1792872288 T=25.95 H=60.33 light=3675
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1079 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1080 confirmed by TFT ACK
+Telemetry #1081 queued: time=1792872290 T=25.92 H=60.45 light=3707
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1081 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1082 confirmed by TFT ACK
+Telemetry #1083 queued: time=1792872292 T=25.92 H=60.50 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1083 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1084 confirmed by TFT ACK
+Telemetry #1085 queued: time=1792872294 T=25.92 H=61.00 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1085 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1086 confirmed by TFT ACK
+Telemetry #1087 queued: time=1792872296 T=25.92 H=61.13 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1087 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1088 confirmed by TFT ACK
+Telemetry #1089 queued: time=1792872298 T=25.92 H=60.83 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1089 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1090 confirmed by TFT ACK
+Telemetry #1091 queued: time=1792872300 T=25.91 H=60.66 light=3724
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1091 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1092 confirmed by TFT ACK
+Telemetry #1093 queued: time=1792872302 T=25.92 H=60.58 light=3711
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1093 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1094 confirmed by TFT ACK
+Telemetry #1095 queued: time=1792872304 T=25.92 H=60.58 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1095 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1096 confirmed by TFT ACK
+Telemetry #1097 queued: time=1792872306 T=25.92 H=60.58 light=3730
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1097 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1098 confirmed by TFT ACK
+Telemetry #1099 queued: time=1792872308 T=25.92 H=60.57 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1099 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1100 confirmed by TFT ACK
+Telemetry #1101 queued: time=1792872310 T=25.91 H=60.70 light=3744
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1101 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1102 confirmed by TFT ACK
+Telemetry #1103 queued: time=1792872312 T=25.89 H=60.60 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1103 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1104 confirmed by TFT ACK
+Telemetry #1105 queued: time=1792872314 T=25.91 H=60.62 light=3670
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1105 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1106 confirmed by TFT ACK
+Telemetry #1107 queued: time=1792872316 T=25.91 H=60.73 light=3676
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1107 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1108 confirmed by TFT ACK
+Telemetry #1109 queued: time=1792872318 T=25.89 H=60.75 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1109 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1110 confirmed by TFT ACK
+Telemetry #1111 queued: time=1792872320 T=25.89 H=60.95 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1111 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1112 confirmed by TFT ACK
+Telemetry #1113 queued: time=1792872322 T=25.88 H=61.04 light=3719
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1113 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1114 confirmed by TFT ACK
+Telemetry #1115 queued: time=1792872324 T=25.88 H=60.94 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1115 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1116 confirmed by TFT ACK
+Telemetry #1117 queued: time=1792872326 T=25.86 H=60.82 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1117 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1118 confirmed by TFT ACK
+Telemetry #1119 queued: time=1792872328 T=25.88 H=60.82 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1119 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1120 confirmed by TFT ACK
+Telemetry #1121 queued: time=1792872330 T=25.88 H=60.72 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1121 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1122 confirmed by TFT ACK
+Telemetry #1123 queued: time=1792872332 T=25.86 H=60.64 light=3734
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1123 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1124 confirmed by TFT ACK
+Telemetry #1125 queued: time=1792872334 T=25.88 H=60.72 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1125 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1126 confirmed by TFT ACK
+Telemetry #1127 queued: time=1792872336 T=25.88 H=60.76 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1127 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1128 confirmed by TFT ACK
+Telemetry #1129 queued: time=1792872338 T=25.88 H=60.87 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1129 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1130 confirmed by TFT ACK
+Telemetry #1131 queued: time=1792872340 T=25.86 H=60.94 light=3735
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1131 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1132 confirmed by TFT ACK
+Telemetry #1133 queued: time=1792872342 T=25.86 H=61.01 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1133 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1134 confirmed by TFT ACK
+Telemetry #1135 queued: time=1792872344 T=25.85 H=60.95 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1135 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1136 confirmed by TFT ACK
+Telemetry #1137 queued: time=1792872346 T=25.82 H=60.94 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1137 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1138 confirmed by TFT ACK
+Telemetry #1139 queued: time=1792872348 T=25.82 H=60.83 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1139 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1140 confirmed by TFT ACK
+Telemetry #1141 queued: time=1792872350 T=25.86 H=60.78 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1141 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1142 confirmed by TFT ACK
+Telemetry #1143 queued: time=1792872352 T=25.85 H=60.73 light=3733
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1143 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1144 confirmed by TFT ACK
+Telemetry #1145 queued: time=1792872354 T=25.86 H=60.67 light=3730
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1145 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1146 confirmed by TFT ACK
+Telemetry #1147 queued: time=1792872356 T=25.85 H=60.68 light=3735
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1147 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1148 confirmed by TFT ACK
+Telemetry #1149 queued: time=1792872358 T=25.85 H=60.65 light=3726
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1149 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1150 confirmed by TFT ACK
+Telemetry #1151 queued: time=1792872360 T=25.85 H=60.65 light=3732
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1151 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1152 confirmed by TFT ACK
+Telemetry #1153 queued: time=1792872362 T=25.84 H=60.62 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1153 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1154 confirmed by TFT ACK
+Telemetry #1155 queued: time=1792872364 T=25.84 H=60.64 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1155 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1156 confirmed by TFT ACK
+Telemetry #1157 queued: time=1792872366 T=25.85 H=60.73 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1157 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1158 confirmed by TFT ACK
+Telemetry #1159 queued: time=1792872368 T=25.84 H=60.85 light=3722
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1159 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1160 confirmed by TFT ACK
+Telemetry #1161 queued: time=1792872370 T=25.84 H=60.93 light=3729
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1161 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1162 confirmed by TFT ACK
+Telemetry #1163 queued: time=1792872372 T=25.81 H=60.92 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1163 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1164 confirmed by TFT ACK
+Telemetry #1165 queued: time=1792872374 T=25.84 H=60.93 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1165 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1166 confirmed by TFT ACK
+Telemetry #1167 queued: time=1792872376 T=25.81 H=61.04 light=3727
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1167 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1168 confirmed by TFT ACK
+Telemetry #1169 queued: time=1792872378 T=25.84 H=60.98 light=3721
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1169 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1170 confirmed by TFT ACK
+Telemetry #1171 queued: time=1792872380 T=25.82 H=60.98 light=3731
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1171 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1172 confirmed by TFT ACK
+LoRa RX: 88 bytes, RSSI=-45 SNR=9.75
+LoRa NODE=1 CNT=3 accepted SOIL=4% raw=2952 BAT=4025mV/80%
+Node TEMP=25.5 C
+Node HUM=58.3%
+LoRa ACK NODE=1 CNT=3: TX started
+LoRa ACK TX complete; RX restored
+Telemetry #1173 queued: time=1792872382 T=25.84 H=61.04 light=3725
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1173 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1174 confirmed by TFT ACK
+Telemetry #1175 queued: time=1792872384 T=25.84 H=60.95 light=3724
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1175 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1176 confirmed by TFT ACK
+Telemetry #1177 queued: time=1792872386 T=25.82 H=60.95 light=3729
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1177 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1178 confirmed by TFT ACK
+Telemetry #1179 queued: time=1792872388 T=25.82 H=60.94 light=3733
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1179 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1180 confirmed by TFT ACK
+Telemetry #1181 queued: time=1792872390 T=25.81 H=60.95 light=3742
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1181 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1182 confirmed by TFT ACK
+Telemetry #1183 queued: time=1792872392 T=25.82 H=60.92 light=3708
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1183 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1184 confirmed by TFT ACK
+Telemetry #1185 queued: time=1792872394 T=25.82 H=60.88 light=3723
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1185 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1186 confirmed by TFT ACK
+Telemetry #1187 queued: time=1792872396 T=25.82 H=60.92 light=3749
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1187 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1188 confirmed by TFT ACK
+Telemetry #1189 queued: time=1792872398 T=25.80 H=61.10 light=3735
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1189 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1190 confirmed by TFT ACK
+Telemetry #1191 queued: time=1792872400 T=25.80 H=61.21 light=3737
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1191 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1192 confirmed by TFT ACK
+Telemetry #1193 queued: time=1792872402 T=25.81 H=61.15 light=3691
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1193 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1194 confirmed by TFT ACK
+Telemetry #1195 queued: time=1792872404 T=25.81 H=61.10 light=3720
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1195 confirmed by TFT ACK
+ESP-NOW MAC delivery: SUCCESS
+Telemetry #1196 confirmed by TFT ACK
